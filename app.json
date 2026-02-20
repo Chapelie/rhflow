@@ -19,7 +19,7 @@
         "backgroundColor": "#1e3a8a"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.mataola.rhflow",
+      "package": "com.mataolas.rhflow",
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.READ_EXTERNAL_STORAGE",
